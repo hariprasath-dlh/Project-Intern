@@ -1,0 +1,13 @@
+# Requirements engineering
+
+Gather in focused rounds; summarize each round and ask only decision-changing questions. Do not re-ask locked decisions unless evidence contradicts them. Translate the accepted problem into a scope that can be built and evaluated.
+
+- Define actors, main user flows, screens/inputs/outputs, business rules, data ownership, failure paths, constraints, accessibility, performance, security, privacy, maintainability and deployment expectations. Include evaluation rubric, demo, offline/network assumptions, localization and integrations only when relevant.
+- Assign stable requirement IDs such as R-001. Mark source (original statement, approved user addition), priority (Must / Should / Optional), acceptance criterion (observable and testable), planned feature/phase ID and verification method. Never silently remove a mandatory requirement. Record explicitly excluded or deferred work with reason and approval.
+- Prioritize a smallest complete product within the deadline; estimate effort as a range with assumptions and contingency. If mandatory scope cannot fit, expose the conflict and propose scope/time/budget alternatives. Do not promise impossible schedules.
+- Define product success: what user outcome improves, how the final output will be demonstrated, and measurable targets where evidence permits. Commercial projects need value proposition and monetization assumptions; assignment projects need rubric traceability.
+- Collect budget cap, currency, free-only constraints, acceptable recurring charges, deadline/time zone, available AI tools/credits, project type, frontend ownership, hosting and expected usage. Estimate one-time and recurring expenses separately, including overage risks. Zero-cost means no paid action; flag credit cards, expiry, sleeping instances and quota limitations. Obtain approval for any cost/scope change.
+- Define the expected final artifact: application, API, CLI, model, report, mobile package or other output, with core flows and demonstration steps. Specify what completion means for each requirement.
+- Resolve contradictions between original task, user constraints and proposed solution before locking. Show the requirements and exclusions, and ask explicit approval. Any later change requires impact analysis (requirements, architecture, tests, cost, deadline and dependencies), revised baseline and approval before affected implementation.
+
+Output: compact requirements matrix (ID, requirement, priority, acceptance), scope/exclusions, success criteria, constraint summary, approval request. At final audit map each ID to implemented behavior and actual evidence; label verified, failed, not run, deferred or approved N/A.

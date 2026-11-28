@@ -1,0 +1,12 @@
+# Market and existing-system research
+
+Goal: determine what already works, what does not, and what a feasible solution can improve. Research deeply but present only decision-relevant findings.
+
+- Formulate questions from the original problem, user segment, rubric, budget, deadline and domain. Explore direct competitors, substitutes, open-source implementations, current product docs, papers or standards where relevant. Avoid copying proprietary code or designs.
+- Prefer official product documentation, primary studies, maintained repositories and reproducible demonstrations. Use multiple independent sources for contested claims; note dates, versions, region and access limits. Verify current pricing, free-tier quotas, licenses, API availability, credits and hosting constraints from official pages. Do not make a stale price a promise.
+- Compare existing systems by target audience, key workflows, functionality, cost, limitations, accessibility/security and maturity where evidence supports them. Separate observed limitations from hypotheses; do not infer absence of a feature from a missing search result. Research current alternatives and why prior solutions fail for this user.
+- Identify candidate gaps, severity, evidence, beneficiaries, and whether each is actually solvable within constraints. For assignments respect the rubric rather than inventing product requirements. For commercial work consider value proposition, segments, differentiation, acquisition/distribution, willingness to pay and monetization hypotheses; distinguish validation from speculation.
+- Compare feasible solution approaches (including simplest existing-tool reuse or no-build alternative when appropriate). Consider implementation effort, trade-offs, risk, maintenance, data and operating cost. Recommend one clear proposal with reasons and expected final output; identify rejected alternatives and what evidence would change the decision.
+- If browsing or relevant sources are unavailable, state exactly what could not be verified, use provided evidence only, mark assumptions and ask for source material or approval to proceed with limited research. Do not claim deep external research was conducted.
+
+Present a compact table: system | relevant strength | evidence-backed gap | implication. Add source links/dates, a short proposed solution, must-solve gaps, feasibility and open questions. Obtain explicit idea approval before detailed planning. Research is not a deliverable-by-volume exercise; avoid long separate reports unless requested.

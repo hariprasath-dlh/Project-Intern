@@ -1,0 +1,12 @@
+# System architecture
+
+Design for the actual workload and risks. Default to the simplest maintainable boundary structure that meets approved requirements; a single app, modular monolith, client/server, mobile, CLI or pipeline may be enough. Use distributed systems only with demonstrated need.
+
+- Map actors, components, trust boundaries and data flow. Include a compact diagram (text or Mermaid), responsibilities, interfaces, storage, external dependencies, error paths, security and deployment topology. State assumptions about load and availability.
+- Define service/module boundaries and ownership, API contracts before implementation, data schema/relationships, validation, authentication/authorization, error contracts and observability. Use migrations, constraints, indexes and transactions where relevant. Avoid cross-layer dependency cycles.
+- Identify frontend strategy: external generation (backend first; empty new frontend folder until import), agent-built UI (approved design before coding), existing frontend (audit and preserve), or no frontend (approved N/A). Capture screens/flows and interfaces during planning even for external generation; derive the actual external prompt only after backend verification.
+- Design a lean folder tree consistent with framework conventions. Example only: `frontend/`, `backend/`, `database/` for migrations/schema if separately needed, tests near their owners, root `PHASE.md`, `COMPLETED_FEATURES.md`, README and safe config. Use `mysql/` only if appropriate; never commit database data files/dumps with confidential content. Do not force this structure onto an existing monorepo or non-web project. No unused folders, wrappers, placeholders or duplicate configs.
+- Evaluate security/privacy threats, performance budgets, failure modes, data lifecycle, cost and recovery. Decide which checks are required before shipping. Plan backwards-compatible migrations and rollback where risk warrants.
+- Document decisions with rationale, alternatives and risks in the approved plan. Identify implementation dependencies, milestones and acceptance criteria. Ask explicit approval for architecture, stack, ownership, scope and any significant integration or service.
+
+Output: concise system diagram, data flow, folder tree, contracts/schema outline, decisions and technical risks. Detailed design may be added to the plan only as necessary; no mandatory extra files.
